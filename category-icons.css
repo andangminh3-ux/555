@@ -1,0 +1,5 @@
+.form-row{grid-template-columns:112px minmax(0,1fr)}
+.form-row label{display:flex;align-items:center;gap:8px;white-space:nowrap;font-weight:750;color:#94a3b8;letter-spacing:0.3px}
+.row-icon.category-icon{display:block;width:32px;height:32px;flex:0 0 32px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(0, 240, 255, 0.45));transition:filter .2s, transform .2s}
+.form-row:hover .row-icon.category-icon{filter:drop-shadow(0 0 12px #00f0ff);transform:scale(1.08)}
+@media(max-width:520px){.form-row{grid-template-columns:104px minmax(0,1fr);gap:8px}.form-row label{gap:6px}.row-icon.category-icon{width:28px;height:28px;flex-basis:28px}}
